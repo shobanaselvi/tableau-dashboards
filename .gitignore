@@ -1,0 +1,16 @@
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Temporary and recovery files
+*.tmp
+*.bak
+*.twb~
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
